@@ -1,2 +1,6 @@
 __pycache__/
 *.pyc
+# The generated letter image must never be committed: the kit check forbids
+# binaries in the repo, and the grader renders entry.png from main.py.
+entry.png
+output/
