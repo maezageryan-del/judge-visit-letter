@@ -1,6 +1,9 @@
 """Glyph atlas: grayscale bitmaps rendered from open Liberation fonts.
-Generated locally by generate_atlas.py; main.py blits these with pure stdlib.
-Each glyph: (width, height, advance, bearing_x, baseline_offset, base85-bytes).
+
+Generated locally by generate_atlas.py; main.py blits these with pure
+stdlib, so the graded program needs no font files and no PIL at all.
+Each glyph: (width, height, advance, bearing_x, baseline_offset,
+base85-encoded bitmap bytes).
 baseline_offset = pixels from glyph top down to the baseline."""
 import base64
 

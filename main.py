@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Judge-visit letter — renders /output/entry.png with pure stdlib.
 
-One image of a handwritten-style letter inviting the AI judge to visit.
-No network, no third-party packages: lettering comes from the glyph atlas
-in glyphs.py (bitmaps rendered locally from open Liberation fonts); the
-desk, paper, doodles, wax seal and stamp are drawn procedurally here.
+One image: a handwritten-style letter inviting the AI judge to visit.
+No network, no third-party packages. The lettering comes from the glyph
+atlas in glyphs.py (bitmaps rendered locally from open Liberation fonts);
+the desk, paper, doodles, wax seal and stamp are all drawn procedurally
+here, pixel by pixel.
 
 Usage: python3 main.py            (writes $MAKEFUN_OUTPUT_DIR/entry.png,
                                     default /output/entry.png)
