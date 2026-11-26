@@ -37,3 +37,17 @@ python3 main.py out.png   # writes the given path (local test)
 ```
 
 Output: one PNG, 1024×1024, ~123 KB (gate: ≤1 MiB, ≤1024×1024). Deterministic — the same run always writes the same bytes. Renders in ~3 seconds.
+
+## Design notes
+
+The reasoning behind the entry — the joke, the scene, the palette, the
+lettering, and what was deliberately left out — is written up in
+[DESIGN.md](DESIGN.md). The short version: one idea, an impossible
+invitation made anyway, with everything on the page serving it. The
+letter does the talking, the desk makes it feel real, and the doodle at
+the foot of the page gives the judge a seat at the table in the only form
+it can take. Nothing on the page is decoration for its own sake; the
+stamp, the seal, the coffee ring, and the leaves are all things that
+would be there if someone had just finished writing this letter at this
+desk. If you change the letter text, the layout re-fits itself by trying
+a ladder of scales until the whole block sits above the doodle strip.
